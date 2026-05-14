@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>AnimeHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HERO -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <img src="img/logo.png"
+            class="logo">
+
+            <p class="subtitulo">
+                O maior catálogo geek de animes da galáxia.
+            </p>
+
+            <!-- CARD IDADE -->
+
+            <div class="idade-card">
+
+                <h2>
+                    Verificação de Idade
+                </h2>
+
+                <p>
+                    Alguns conteúdos possuem restrição etária.
+                </p>
+
+                <select id="idadeUsuario">
+
+                    <option value="">
+                        Selecione sua idade
+                    </option>
+
+                    <option value="10">10+</option>
+
+                    <option value="12">12+</option>
+
+                    <option value="14">14+</option>
+
+                    <option value="16">16+</option>
+
+                    <option value="18">18+</option>
+
+                </select>
+
+                <button onclick="mostrarAnimes()">
+                    Entrar no AnimeHub
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- CATALOGO -->
+
+    <main id="catalogo"></main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+
+    --preto: #000000;
+
+    --preto-secundario: #0d0d0d;
+
+    --cinza-card: #151515;
+
+    --amarelo: #ffb300;
+
+    --amarelo-hover: #ffcc33;
+
+    --branco: #ffffff;
+
+    --cinza-texto: #cfcfcf;
+}
+
+*{
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+
+    background: var(--preto);
+
+    color: var(--branco);
+}
+
+/* HERO */
+
+.hero{
+
+    min-height: 100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.85),
+    rgba(0,0,0,0.95)),
+    url('img/banner.jpg');
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+}
+
+/* CONTEUDO */
+
+.hero-content{
+
+    text-align: center;
+}
+
+/* LOGO */
+
+.logo{
+
+    width: 320px;
+
+    margin-bottom: 20px;
+}
+
+/* SUBTITULO */
+
+.subtitulo{
+
+    color: var(--cinza-texto);
+
+    margin-bottom: 40px;
+
+    font-size: 18px;
+}
+
+/* CARD IDADE */
+
+.idade-card{
+
+    background: rgba(15,15,15,0.95);
+
+    border: 2px solid var(--amarelo);
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    width: 100%;
+
+    max-width: 420px;
+
+    margin: auto;
+
+    box-shadow:
+    0 0 25px rgba(255,179,0,0.4);
+
+    backdrop-filter: blur(10px);
+}
+
+.idade-card h2{
+
+    color: var(--amarelo);
+
+    margin-bottom: 10px;
+}
+
+.idade-card p{
+
+    color: var(--cinza-texto);
+
+    margin-bottom: 20px;
+}
+
+/* SELECT */
+
+select{
+
+    width: 100%;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 2px solid var(--amarelo);
+
+    background: var(--cinza-card);
+
+    color: white;
+
+    font-size: 16px;
+
+    margin-bottom: 20px;
+
+    outline: none;
+}
+
+/* BOTAO */
+
+button{
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: var(--amarelo);
+
+    color: black;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+
+    background: var(--amarelo-hover);
+
+    transform: scale(1.03);
+
+    box-shadow:
+    0 0 20px rgba(255,179,0,0.7);
+}
+
+/* CATALOGO */
+
+#catalogo{
+
+    padding: 60px;
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 30px;
+}
+
+/* CARD */
+
+.card{
+
+    background: var(--cinza-card);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+
+    border: 1px solid #222;
+}
+
+.card:hover{
+
+    transform: translateY(-10px);
+
+    box-shadow:
+    0 0 20px rgba(255,179,0,0.4),
+    0 0 40px rgba(255,179,0,0.2);
+}
+
+/* IMAGEM */
+
+.card img{
+
+    width: 100%;
+
+    height: 340px;
+
+    object-fit: cover;
+}
+
+/* CONTEUDO */
+
+.conteudo{
+
+    padding: 20px;
+}
+
+.conteudo h2{
+
+    color: var(--amarelo);
+
+    margin-bottom: 10px;
+}
+
+.genero{
+
+    color: var(--cinza-texto);
+
+    margin-bottom: 10px;
+}
+
+.nota{
+
+    color: var(--amarelo);
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+/* CURIOSIDADE */
+
+.curiosidade{
+
+    margin-top: 20px;
+
+    background: #1f1f1f;
+
+    border-left: 4px solid var(--amarelo);
+
+    padding: 15px;
+
+    border-radius: 10px;
+}
+
+/* PREMIUM */
+
+.premium{
+
+    border: 2px solid var(--amarelo);
+
+    box-shadow:
+    0 0 20px rgba(255,179,0,0.5);
+}
+
+/* RESTRITO */
+
+.restrito{
+
+    color: red;
+
+    text-align: center;
+
+    padding: 30px;
+
+    font-weight: bold;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .logo{
+        width: 250px;
+    }
+
+    #catalogo{
+        padding: 20px;
+    }
+
+    .idade-card{
+        padding: 25px;
+    }
+}
